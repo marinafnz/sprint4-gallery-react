@@ -31,7 +31,7 @@ export function ImageItem({
   const moveStyle = {
     transform: CSS.Transform.toString(transform),
     transition,
-    background: isSelected ? " #a46bc1 " : "#cdcaca",
+    background: isSelected ? " #c45454 " : "#c49cbb",
   };
 
   function hasClassName(value: string) {
