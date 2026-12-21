@@ -4,7 +4,7 @@ import { CSS } from "@dnd-kit/utilities";
 import { Star, Trash2, Move } from "lucide-react";
 
 interface ImageItemProps {
-  image: Image,
+  image: Image;
   isFeatured: boolean;
   isSelected: boolean;
   onDelete: (id: string) => void;
@@ -55,7 +55,42 @@ export function ImageItem({
   }
   return (
     <>
-     
+      <div ref={setNodeRef} style={moveStyle} className={cardClass}>
+        {isFeatured && (
+          <span className="featured-tag" aria-label="Destacada">
+            <Star size={22} aria-hidden="true" />
+          </span>
+        )}
+
+        <input
+          type="checkbox"
+          checked={isSelected}
+          onChange={handleSelect}
+          aria-label={`Seleccionar ${image.alt}`}
+        />
+
+        <img src={image.src} alt={image.alt} className="image-pic" />
+
+        <button
+          type="button"
+          onClick={handleDelete}
+          className="delete-btn"
+          aria-label={`Eliminar ${image.alt}`}
+        >
+          <Trash2 size={22} aria-hidden="true" />
+        </button>
+
+        <button
+          type="button"
+          ref={setActivatorNodeRef}
+          {...attributes}
+          {...listeners}
+          className="move-btn"
+          aria-label={`Mover ${image.alt}`}
+        >
+          <Move size={22} aria-hidden="true" />
+        </button>
+      </div>
     </>
   );
 }
