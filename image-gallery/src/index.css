@@ -33,7 +33,17 @@
   background-color: rgb(14, 14, 130);
 }
 
-
+.featured-tag{
+  background-color: rgb(159, 159, 4);
+  border-radius: 50%;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  border: none;
+  color: rgb(0, 0, 0);
+  width: fit-content;
+  padding: 10px;
+}
 
 @media (min-width: 768px){
   .move-btn, .delete-btn {
