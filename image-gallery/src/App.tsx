@@ -8,11 +8,9 @@ function App() {
 
   return (
     <>
-    <body className="body-page"> 
     <main className="main-page">
       <Gallery />
     </main>
-      </body>
     </>
   )
 }
