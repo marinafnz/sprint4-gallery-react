@@ -43,9 +43,7 @@ export function ImageItem({
     isFeatured ? "featured" : "",
     isSelected ? "selected" : "",
     isDragging ? "dragging" : "",
-  ]
-    .filter(hasClassName)
-    .join(" ");
+  ].filter(hasClassName).join(" ");
 
   function handleSelect() {
     onToggleSelect(image.id);
@@ -57,7 +55,7 @@ export function ImageItem({
     <>
       <div ref={setNodeRef} style={moveStyle} className={cardClass}>
         {isFeatured && (
-          <span className="featured-tag" aria-label="Destacada">
+          <span className="featured-tag" aria-label="Ilustracion destacada">
             <Star size={22} aria-hidden="true" />
           </span>
         )}
